@@ -10376,6 +10376,7 @@ static void rna_def_nodes(BlenderRNA *brna)
   define("GeometryNode", "GeometryNodeCurveSplineType");
   define("GeometryNode", "GeometryNodeCurveStar");
   define("GeometryNode", "GeometryNodeCurvesToGreasePencil");
+  define("GeometryNode", "GeometryNodeGreasePencilHierarchy");
   define("GeometryNode", "GeometryNodeCurveToMesh");
   define("GeometryNode", "GeometryNodeCurveToPoints");
   define("GeometryNode", "GeometryNodeDeformCurvesOnSurface");
